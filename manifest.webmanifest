@@ -1,0 +1,11 @@
+{
+  "name": "Print Tools",
+  "short_name": "Print Tools",
+  "description": "Free printable generators: bingo cards, raffle tickets, grid paper, place cards, flashcards, staff paper, calendars, chore charts, tournament brackets and sign-up sheets.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f2e7",
+  "theme_color": "#24304d",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
