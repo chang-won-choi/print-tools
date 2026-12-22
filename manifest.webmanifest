@@ -1,7 +1,7 @@
 {
   "name": "Print Tools",
   "short_name": "Print Tools",
-  "description": "Free printable generators: bingo cards, raffle tickets, grid paper, place cards, flashcards, staff paper, calendars, chore charts, tournament brackets and sign-up sheets.",
+  "description": "Free printable generators: bingo cards, raffle tickets, grid paper, place cards, flashcards, staff paper, calendars, chore charts, tournament brackets, sign-up sheets and round-robin schedules.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
