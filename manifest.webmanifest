@@ -1,11 +1,15 @@
 {
   "name": "Print Tools",
   "short_name": "Print Tools",
-  "description": "Free printable generators: bingo cards, raffle tickets, grid paper, place cards, flashcards, staff paper, calendars, chore charts, tournament brackets, sign-up sheets and round-robin schedules.",
-  "start_url": "/",
-  "scope": "/",
+  "description": "Free printable generators: bingo cards, raffle tickets, graph paper, place cards, flashcards, staff paper, calendars, chore charts, tournament brackets, sign-up sheets, round-robin schedules, weekly schedules, math worksheets, word search puzzles, handwriting sheets and homeschool transcripts.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f7f2e7",
   "theme_color": "#24304d",
-  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
 }
